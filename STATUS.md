@@ -43,11 +43,8 @@ looking at the rendered page — nobody has eyeballed this in a browser yet.)*
    the six-week plan table in `guides/start-here.md`, and the "specificity
    ladder" in `guides/supplemental-essays.md`. Inline SVG, `alt` text required,
    and no diagram may carry information that isn't also in the prose.
-3. **`assets/css/style.css` had an uncommitted working-tree edit** as of this
-   writing (removing two redundant blocks that duplicated rules Codex had
-   already written, plus a `--graphite` tweak). If that is still uncommitted,
-   it is Codex's in-progress work — check with Codex before committing or
-   reverting it.
+3. ~~Uncommitted stylesheet edit~~ — resolved. Codex committed it as
+   `1a64aad "Preserve example and print styling"`. Both trees are clean.
 
 ### A process warning for whoever commits next
 
