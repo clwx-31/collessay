@@ -282,6 +282,7 @@ actually means, and it is much less about writing than people tell you.
 
 ---
 
-Next: [the example library](example-library/) — shorter annotated examples
-across other prompts, weak-vs-strong supplement pairs, and where to find the real
-published essays.
+Next: [the example library](example-library/) — shorter annotated examples,
+weak-vs-strong supplement pairs, and where to find the real published essays.
+Then [five more essays](five-more/), spread across Prompts 1, 3, 4 and 7 plus a
+UC Personal Insight Question.

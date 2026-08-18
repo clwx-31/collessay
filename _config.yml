@@ -34,6 +34,7 @@ nav:
   - { title: "Supplemental essays",     url: "/guides/supplemental-essays/", blurb: "Why Us, Why Major, community, and the 150-word squeeze." }
   - { title: "Annotated examples",      url: "/examples/",        blurb: "One topic written three times — Good, Great, Best. See the difference." }
   - { title: "Example library",         url: "/examples/example-library/", blurb: "More annotated originals, weak-vs-strong supplement pairs, and the real published essays." }
+  - { title: "Five more essays",        url: "/examples/five-more/", blurb: "Prompts 1, 3, 4 and 7 plus a UC Personal Insight Question, across all three tiers." }
   - { title: "Revision",                url: "/guides/revision/",           blurb: "The five-pass method that turns a draft into a submission." }
   - { title: "Mistakes that sink essays", url: "/guides/mistakes/",         blurb: "The failure modes readers see a thousand times a season." }
   - { title: "AI, honesty & your voice", url: "/guides/ai-and-honesty/",    blurb: "Where the line is, and how to use tools without losing the essay." }

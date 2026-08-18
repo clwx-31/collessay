@@ -156,7 +156,11 @@ people, use it.
 
 Always read the actual prompt on the actual portal for the actual year.
 
-For an annotated Prompt 6 essay and a Good-vs-Great Prompt 2 comparison, see the
-[example library](/collessay/examples/example-library/).
+Annotated essays for Prompts **1, 3, 4 and 7** are in
+[five more essays](/collessay/examples/five-more/); Prompt **6** and a
+Good-vs-Great Prompt **2** comparison are in the
+[example library](/collessay/examples/example-library/). A worked **UC Personal
+Insight Question** at 350 words is in five-more too — it's a different discipline
+and worth reading before you write one.
 
 Next: [Supplemental essays](../supplemental-essays/).

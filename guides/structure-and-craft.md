@@ -154,6 +154,8 @@ mastery or indifference, and you don't get to choose which.
 produces a denser essay than expanding from scarcity, every time.
 
 See all of this working at once in [the three-tier ladder](/collessay/examples/) —
-the same topic written Good, Great, and Best.
+the same topic written Good, Great, and Best. For a formal experiment that
+genuinely earns its structure (and the test for when yours doesn't), see the
+footnote essay in [five more essays](/collessay/examples/five-more/).
 
 Next: [The Common App prompts](../common-app-prompts/).

@@ -22,6 +22,7 @@ books and free tools.
 | [`guides/supplemental-essays.md`](guides/supplemental-essays.md) | Why Us, Why Major, community, short answers |
 | [`examples/index.md`](examples/index.md) | **One topic written three times** — Good, Great, Best, fully annotated |
 | [`examples/example-library.md`](examples/example-library.md) | More annotated originals, weak-vs-strong supplement pairs, real published essays |
+| [`examples/five-more.md`](examples/five-more.md) | Five more: Prompts 1, 3, 4, 7 + a UC Personal Insight Question, across all tiers |
 | [`guides/revision.md`](guides/revision.md) | The five-pass revision method |
 | [`guides/mistakes.md`](guides/mistakes.md) | Failure modes, ranked by damage |
 | [`guides/ai-and-honesty.md`](guides/ai-and-honesty.md) | Where the line is, and why crossing it loses on the merits |

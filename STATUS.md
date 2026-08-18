@@ -3,7 +3,7 @@
 Kept in the repo (not in any one tool's memory) so **any** agent — Claude Code,
 Codex, whatever comes next — can pick up exactly where the last one stopped.
 
-**Last updated:** 2026-08-18 — annotated examples added (13 pages total). Visual pass still open.
+**Last updated:** 2026-08-18 — 8 annotated example essays across 14 pages. Visual pass still open.
 
 ---
 
@@ -12,8 +12,8 @@ Codex, whatever comes next — can pick up exactly where the last one stopped.
 | Area | State | Owner |
 |---|---|---|
 | Site structure (Jekyll, layout, nav) | ✅ Done | — |
-| All 13 content pages | ✅ Written | Claude |
-| Annotated examples (3-tier ladder + library) | ✅ Written | Claude |
+| All 14 content pages | ✅ Written | Claude |
+| Annotated examples (3-tier ladder, library, five more) | ✅ Written | Claude |
 | Resource links verified | ✅ Checked 2026-08-18 | Claude |
 | **Visual design** | 🔴 **Placeholder CSS — needs the real pass** | **Codex** |
 | Images / diagrams | 🔴 None yet | Codex |
@@ -88,7 +88,9 @@ Specific things the placeholder CSS does *not* handle yet:
   `examples/example-library.md` adds a Prompt 6 essay, a Good-vs-Great Prompt 2
   opening/ending comparison, weak-vs-strong "Why us?" and "Why major?" pairs, a
   100-word short-answer progression, and a guided reading list of the real
-  published collections. All originals are **explicitly labeled as written for
+  published collections. `examples/five-more.md` adds five full essays covering
+  Common App Prompts 1 (Great), 3 (Best), 4 (Good) and 7 (Best, footnote form),
+  plus a 350-word UC Personal Insight Question (Best). All originals are **explicitly labeled as written for
   this site** — no real students' essays are reproduced, and none are presented
   as real. Keep that labeling if you edit those pages.
 

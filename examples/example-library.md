@@ -319,7 +319,8 @@ school, are more calibrating than anything a national collection will show you.
 
 ## What to do now
 
-1. Read the [three-tier ladder](../) if you haven't.
+1. Read the [three-tier ladder](../) if you haven't, then
+   [five more essays](../five-more/) across Prompts 1, 3, 4, 7 and the UC form.
 2. Read five real essays from the table above. Then close the tabs.
 3. Go do the [twelve excavation exercises](../../guides/finding-your-topic/).
    Badly. Without editing.

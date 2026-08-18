@@ -72,6 +72,7 @@ html {
 body.site {
   min-width: 20rem;
   margin: 0;
+  overflow-x: hidden;
   background-color: var(--paper);
   background-image:
     radial-gradient(circle at 1px 1px, var(--texture-dot) 0.8px, transparent 0.9px),
@@ -161,7 +162,7 @@ button:focus-visible,
   display: grid;
   grid-template-columns: minmax(10rem, 1fr) minmax(18rem, 1.4fr) minmax(10rem, 1fr);
   align-items: center;
-  width: min(100% - 3rem, 92rem);
+  width: min(calc(100% - 3rem), 92rem);
   min-height: 5.25rem;
   margin: 0 auto;
   gap: 2rem;
@@ -285,7 +286,7 @@ button:focus-visible,
 .site-shell {
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);
-  width: min(100% - 3rem, 92rem);
+  width: min(calc(100% - 3rem), 92rem);
   min-height: calc(100vh - 5.25rem);
   margin: 0 auto;
   gap: clamp(2.5rem, 5vw, 6.5rem);
@@ -783,7 +784,7 @@ button:focus-visible,
 /* Annotated example essays */
 .essay {
   position: relative;
-  width: min(100% + 5rem, 52rem);
+  width: min(calc(100% + 5rem), 52rem);
   margin: 3rem 0 3.5rem;
   padding: clamp(2.2rem, 5vw, 4rem) clamp(1.5rem, 5vw, 4.5rem);
   border: 1px solid var(--rule-strong);
@@ -833,7 +834,7 @@ button:focus-visible,
 /* Home */
 .is-home .site-shell {
   grid-template-columns: 1fr;
-  width: min(100% - 3rem, 92rem);
+  width: min(calc(100% - 3rem), 92rem);
   padding-top: clamp(2.5rem, 6vw, 6rem);
 }
 
@@ -1139,7 +1140,7 @@ button:focus-visible,
   counter-increment: resource-card;
 }
 
-.card:nth-child(odd) {
+.card:nth-child(even) {
   border-right: 1px solid var(--rule-strong);
 }
 
@@ -1275,7 +1276,7 @@ button:focus-visible,
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: end;
-  width: min(100% - 3rem, 92rem);
+  width: min(calc(100% - 3rem), 92rem);
   margin: 0 auto;
   padding: 3rem 0 3.5rem;
   border-top: 1px solid var(--ink);
@@ -1315,7 +1316,7 @@ button:focus-visible,
   .site-header-inner,
   .site-shell,
   .site-footer {
-    width: min(100% - 2.5rem, 92rem);
+    width: min(calc(100% - 2.5rem), 92rem);
   }
 
   .site-shell {
@@ -1429,6 +1430,7 @@ button:focus-visible,
 
   .site-header-inner {
     width: calc(100% - 2rem);
+    gap: 0.75rem;
   }
 
   .site-brand {
@@ -1440,6 +1442,8 @@ button:focus-visible,
   }
 
   .site-main {
+    width: 100%;
+    max-width: 100%;
     padding: 2.5rem 1rem 4.5rem;
   }
 
@@ -1510,8 +1514,24 @@ button:focus-visible,
   }
 
   .home-hero {
+    width: 100%;
+    max-width: 100%;
     gap: 3.5rem;
     padding-bottom: 4.5rem;
+  }
+
+  .home-hero-copy,
+  .home-sections,
+  .home-actions {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .home-hero-copy p,
+  .home-hero-copy blockquote,
+  .home-hero-copy .callout {
+    overflow-wrap: break-word;
   }
 
   .home-hero-copy > h1 {
@@ -1531,7 +1551,8 @@ button:focus-visible,
   }
 
   .primary-action {
-    width: calc(100% - 0.4rem);
+    width: 100%;
+    min-width: 0;
   }
 
   .secondary-action {
