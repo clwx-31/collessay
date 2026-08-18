@@ -76,9 +76,15 @@ what's really there, not for a generic template.
 .site  .site-header  .site-brand  .site-tagline  .skip-link
 .site-shell  .site-nav  .site-nav-title  .site-nav-list  .site-nav-item  .is-current
 .site-main  .page-head  .page-title  .page-blurb  .page-meta
-.prose  .card-grid  .card  .callout
+.prose  .card-grid  .card  .callout  .essay
 .site-footer  .site-footer-note
 ```
+
+`.essay` wraps full example-essay texts on `/examples/` — long passages of
+manuscript set inside explanatory prose. They need to read as a distinct
+*specimen*, plainly separated from the annotation around them. This is the most
+interesting design problem on the site; the current treatment is a tinted box and
+deserves better.
 
 `.callout` is used throughout the content for emphasized asides. `.card-grid` /
 `.card` render the guide index on the home page. `.prose` wraps all
@@ -98,6 +104,10 @@ something about the content would help you design, read it — that's the point.
   doesn't hedge or sell. Name the trade-offs. Say when something won't work.
 - **No filler.** No "in today's competitive landscape." Every paragraph earns
   its place.
+- **Never present an invented essay as a real one.** Original example essays are
+  welcome and valuable, but every one must be explicitly labeled as written for
+  this site, near the top of its page. Do not reproduce essays published by
+  colleges — they're copyrighted; link to the collection instead.
 - **No false authority.** Don't invent statistics, admission rates, or quotes
   from admissions officers. Where a factual claim is made, it must be traceable
   to a source in `resources.md` or stated as the judgment it is.

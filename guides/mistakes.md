@@ -111,4 +111,7 @@ Read your draft and ask:
 If you can't answer that in one specific sentence, the essay isn't working yet —
 regardless of how well it's written.
 
+Every failure mode above is visible in the *Good* version of
+[the three-tier ladder](/collessay/examples/), with the fixes annotated.
+
 Next: [AI, honesty & your voice](../ai-and-honesty/).

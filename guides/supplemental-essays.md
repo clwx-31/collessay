@@ -124,4 +124,7 @@ each and adapt — **adapt, never paste**:
   November 1.
 - Some schools add supplements late or change them. Re-check in October.
 
+Weak-vs-strong "Why us?", "Why major?", and 100-word short-answer pairs are in the
+[example library](/collessay/examples/example-library/).
+
 Next: [Revision](../revision/).

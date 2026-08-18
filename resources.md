@@ -45,6 +45,10 @@ people who read the essays. Unusually specific and refreshingly blunt.
 ## 3 · Real published essays (with the correct way to read them)
 
 <div class="callout" markdown="1">
+**This site has its own [annotated examples](/collessay/examples/)** — one topic
+written at three quality levels, with every difference explained. Read those for
+the *mechanism*, then read the collections below for range.
+
 **Read examples for range, never for template.** The reliable way to ruin an
 essay is to admire a published one and reverse-engineer its structure. Read five,
 notice how *different* they are from each other, then close the tab and write

@@ -20,6 +20,8 @@ books and free tools.
 | [`guides/structure-and-craft.md`](guides/structure-and-craft.md) | Openings, scene vs. reflection, endings, sentences |
 | [`guides/common-app-prompts.md`](guides/common-app-prompts.md) | All 7 prompts decoded, with the traps |
 | [`guides/supplemental-essays.md`](guides/supplemental-essays.md) | Why Us, Why Major, community, short answers |
+| [`examples/index.md`](examples/index.md) | **One topic written three times** — Good, Great, Best, fully annotated |
+| [`examples/example-library.md`](examples/example-library.md) | More annotated originals, weak-vs-strong supplement pairs, real published essays |
 | [`guides/revision.md`](guides/revision.md) | The five-pass revision method |
 | [`guides/mistakes.md`](guides/mistakes.md) | Failure modes, ranked by damage |
 | [`guides/ai-and-honesty.md`](guides/ai-and-honesty.md) | Where the line is, and why crossing it loses on the merits |
@@ -40,6 +42,7 @@ _layouts/default.html  the page skeleton — semantic HTML, styled by CSS
 assets/css/style.css   all visual design lives here
 assets/img/            images and diagrams
 index.md               home
+examples/*.md          annotated example essays
 resources.md           resource library
 guides/*.md            the guides
 ```
@@ -70,6 +73,10 @@ jekyll serve
 See [`AGENTS.md`](AGENTS.md) for the full contract and the design brief.
 
 ## Privacy
+
+All example essays on this site were **written for this site**. They are not real
+students' work and are not presented as such; the real published collections are
+linked, not reproduced.
 
 **This repo is public and contains zero personal information** — no grades, no
 scores, no essay drafts, no college list. That is a hard rule, not a preference.

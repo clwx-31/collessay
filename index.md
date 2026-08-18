@@ -19,6 +19,10 @@ It is built on one premise:
 **If you read one page, read [Finding your topic](/collessay/guides/finding-your-topic/).**
 Topic choice determines roughly 80% of the outcome. A brilliantly written essay
 about a mediocre topic loses to a plainly written essay about the right one.
+
+**If you want to see what "best" actually means**, read
+[the three-tier ladder](/collessay/examples/) — one ordinary topic written three
+times, Good then Great then Best, with every difference annotated.
 </div>
 
 ## The guides

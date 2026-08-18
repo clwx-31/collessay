@@ -32,6 +32,8 @@ nav:
   - { title: "Structure & craft",       url: "/guides/structure-and-craft/", blurb: "Openings, scene vs. summary, the reflection engine, endings." }
   - { title: "The Common App prompts",  url: "/guides/common-app-prompts/", blurb: "All 7 prompts for 2026–27, decoded, with traps." }
   - { title: "Supplemental essays",     url: "/guides/supplemental-essays/", blurb: "Why Us, Why Major, community, and the 150-word squeeze." }
+  - { title: "Annotated examples",      url: "/examples/",        blurb: "One topic written three times — Good, Great, Best. See the difference." }
+  - { title: "Example library",         url: "/examples/example-library/", blurb: "More annotated originals, weak-vs-strong supplement pairs, and the real published essays." }
   - { title: "Revision",                url: "/guides/revision/",           blurb: "The five-pass method that turns a draft into a submission." }
   - { title: "Mistakes that sink essays", url: "/guides/mistakes/",         blurb: "The failure modes readers see a thousand times a season." }
   - { title: "AI, honesty & your voice", url: "/guides/ai-and-honesty/",    blurb: "Where the line is, and how to use tools without losing the essay." }

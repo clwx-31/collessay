@@ -153,4 +153,7 @@ mastery or indifference, and you don't get to choose which.
 **Overwrite, then cut.** Draft to 800 and remove 150. Cutting from abundance
 produces a denser essay than expanding from scarcity, every time.
 
+See all of this working at once in [the three-tier ladder](/collessay/examples/) —
+the same topic written Good, Great, and Best.
+
 Next: [The Common App prompts](../common-app-prompts/).

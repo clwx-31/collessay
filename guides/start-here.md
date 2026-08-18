@@ -63,4 +63,5 @@ drags"), refuse their prescription ("add a quote from Thoreau").
 - Don't know what to write about → [Finding your topic](../finding-your-topic/)
 - Have a topic, don't know how to build it → [Structure & craft](../structure-and-craft/)
 - Have a draft, it feels flat → [Revision](../revision/) then [Mistakes](../mistakes/)
+- Want to see what good, great and best actually look like → [Annotated examples](/collessay/examples/)
 - Need the raw links → [Resource library](/collessay/resources/)

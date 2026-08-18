@@ -156,4 +156,7 @@ people, use it.
 
 Always read the actual prompt on the actual portal for the actual year.
 
+For an annotated Prompt 6 essay and a Good-vs-Great Prompt 2 comparison, see the
+[example library](/collessay/examples/example-library/).
+
 Next: [Supplemental essays](../supplemental-essays/).
