@@ -3,7 +3,8 @@
 Kept in the repo (not in any one tool's memory) so **any** agent — Claude Code,
 Codex, whatever comes next — can pick up exactly where the last one stopped.
 
-**Last updated:** 2026-08-18 — 8 annotated example essays across 14 pages. Visual pass still open.
+**Last updated:** 2026-08-18 — 8 annotated example essays across 14 pages.
+**Codex's visual pass has landed** (~1,800-line stylesheet, committed and live).
 
 ---
 
@@ -15,45 +16,46 @@ Codex, whatever comes next — can pick up exactly where the last one stopped.
 | All 14 content pages | ✅ Written | Claude |
 | Annotated examples (3-tier ladder, library, five more) | ✅ Written | Claude |
 | Resource links verified | ✅ Checked 2026-08-18 | Claude |
-| **Visual design** | 🔴 **Placeholder CSS — needs the real pass** | **Codex** |
-| Images / diagrams | 🔴 None yet | Codex |
-| Print stylesheet for the checklist | 🔴 Not written | Codex |
+| **Visual design** | ✅ **Done** — real stylesheet, light/dark, reduced-motion, JS table enhancement | Codex |
+| Images / diagrams | ⚠️ Favicon only (`assets/img/favicon.svg`); no explanatory diagrams | Codex |
+| Print stylesheet | ✅ Done — real `@page` rules at `style.css:1689` | Codex |
 | GitHub Pages published | ✅ Live | — |
 
-## ▶ Next up: the visual pass (Codex)
+## ▶ Where things actually stand
 
-This is the one open piece of work.
+**The visual pass is done.** Codex replaced the placeholder stylesheet with a
+real design (`assets/css/style.css`, ~1,800 lines) and adjusted
+`_layouts/default.html`. It is committed, pushed, and live. **Do not "do the
+visual pass" — it has been done.** Read the stylesheet before changing anything
+in it.
 
-1. Open `~/git/claude/quad/collessay` as the working directory.
-2. Read `AGENTS.md` — the design brief and the full list of class hooks are in
-   the **"For Codex — the visual brief"** section.
-3. Read the content in `guides/` and `resources.md` so the design fits the real
-   material (long prose, wide tables, checklists, `.callout` asides).
-4. Replace `assets/css/style.css` wholesale. Adjust `_layouts/default.html` if
-   the design needs different markup — just keep the Liquid tags and the
-   `site.nav` loop working.
-5. Don't touch the `.md` content files.
+Verified present: light and dark themes, `prefers-reduced-motion`, a real
+`@media print` block with `@page` rules, responsive breakpoints, and
+JavaScript-enhanced table handling. *(Verified by inspecting the source, not by
+looking at the rendered page — nobody has eyeballed this in a browser yet.)*
 
-Specific things the placeholder CSS does *not* handle yet:
+### Actually open
 
-- The checklist page (`guides/checklist.md`) is meant to be **printed**. It has
-  no `@media print` rules at all.
-- Wide tables (the prompt table, the resource tables) just overflow-scroll.
-  They deserve real treatment on mobile.
-- The sidebar nav becomes a plain stacked list under 900px. On a phone it pushes
-  all content below a long list — it needs to collapse or move.
-- `.card-grid` on the home page is functional but plain.
-- **`.essay` blocks** on `/examples/` are the most interesting unsolved design
-  problem here: three full 600-word essays set inside annotation, which must
-  read as distinct specimens without becoming visually exhausting. Currently a
-  tinted box. Consider a manuscript/typewriter register, a left rule, numbered
-  paragraphs, or a genuinely different type treatment.
-- The `@media print` block exists but is minimal — the checklist still needs
-  real print treatment (usable checkboxes, no orphaned headings).
-- No images or diagrams exist. The six-week plan table in
-  `guides/start-here.md` and the "specificity ladder" in
-  `guides/supplemental-essays.md` are the two places a diagram would genuinely
-  help.
+1. **Nobody has looked at it.** Open the live site on a phone and on a desktop,
+   in both light and dark, and print `/guides/checklist/` to PDF. That is the
+   only real check that hasn't happened.
+2. **No explanatory diagrams exist.** The two places one would genuinely help:
+   the six-week plan table in `guides/start-here.md`, and the "specificity
+   ladder" in `guides/supplemental-essays.md`. Inline SVG, `alt` text required,
+   and no diagram may carry information that isn't also in the prose.
+3. **`assets/css/style.css` had an uncommitted working-tree edit** as of this
+   writing (removing two redundant blocks that duplicated rules Codex had
+   already written, plus a `--graphite` tweak). If that is still uncommitted,
+   it is Codex's in-progress work — check with Codex before committing or
+   reverting it.
+
+### A process warning for whoever commits next
+
+Two commits in this repo (`bfcf928`, `44a608d`) were made by Claude with
+`git add -A` and **swept in Codex's stylesheet and layout work under Claude's
+commit messages.** The git history therefore misattributes the visual design.
+Don't compound it: `git status` and stage deliberately when two agents are
+working the same tree.
 
 ## Repository facts
 

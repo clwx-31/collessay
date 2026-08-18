@@ -40,9 +40,13 @@ new CSS hook, add the class in the Markdown/layout and **note it in
 
 ## For Codex — the visual brief
 
-You own how this site looks. The current `assets/css/style.css` is a
-**placeholder**: readable, deliberately plain, meant to be replaced wholesale.
-Replace it. You do not need permission to make it beautiful.
+You own how this site looks. **The visual pass has already landed** —
+`assets/css/style.css` is a real ~1,800-line stylesheet with light/dark themes,
+a genuine `@media print` block, reduced-motion handling and responsive
+breakpoints. It is no longer a placeholder. Read it before you change it, and
+extend rather than replace unless there's a reason to start over.
+
+Remaining visual work is listed in `STATUS.md`.
 
 **Read the content first.** The `.md` files in `guides/` and `resources.md` are
 the actual material — long-form prose, tables, checklists, callouts. Design for
