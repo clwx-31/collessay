@@ -1,0 +1,39 @@
+title: collessay
+tagline: Everything you need to write a college essay that actually lands.
+description: A free, open library of guides, frameworks, checklists and vetted links for writing the college application essay.
+baseurl: "/collessay"
+url: "https://clwx-31.github.io"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+permalink: pretty
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: "default" }
+
+exclude:
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - STATUS.md
+  - Gemfile
+  - Gemfile.lock
+
+# Ordered nav. Add a guide here and it appears in the sidebar + home grid.
+nav:
+  - { title: "Start here",              url: "/guides/start-here/",        blurb: "How to use this site, and the 6-week plan." }
+  - { title: "What admissions reads for", url: "/guides/what-admissions-reads-for/", blurb: "What the essay is actually scored on — and what it can't fix." }
+  - { title: "Finding your topic",      url: "/guides/finding-your-topic/", blurb: "Twelve excavation exercises. The topic is 80% of the outcome." }
+  - { title: "Structure & craft",       url: "/guides/structure-and-craft/", blurb: "Openings, scene vs. summary, the reflection engine, endings." }
+  - { title: "The Common App prompts",  url: "/guides/common-app-prompts/", blurb: "All 7 prompts for 2026–27, decoded, with traps." }
+  - { title: "Supplemental essays",     url: "/guides/supplemental-essays/", blurb: "Why Us, Why Major, community, and the 150-word squeeze." }
+  - { title: "Revision",                url: "/guides/revision/",           blurb: "The five-pass method that turns a draft into a submission." }
+  - { title: "Mistakes that sink essays", url: "/guides/mistakes/",         blurb: "The failure modes readers see a thousand times a season." }
+  - { title: "AI, honesty & your voice", url: "/guides/ai-and-honesty/",    blurb: "Where the line is, and how to use tools without losing the essay." }
+  - { title: "Final checklist",         url: "/guides/checklist/",          blurb: "The pre-submit pass. Print it." }
+  - { title: "Resource library",        url: "/resources/",                 blurb: "Vetted links: official sources, real examples, books, tools." }

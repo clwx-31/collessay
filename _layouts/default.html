@@ -1,0 +1,65 @@
+<!doctype html>
+<!--
+  collessay — base layout.
+  VISUALS ARE OWNED BY CODEX. See AGENTS.md.
+  This file is a deliberately plain, semantic skeleton. Restyle it freely, but:
+    - keep the class names below (they are the styling contract)
+    - keep the {{ }} Liquid tags and the site.nav loop
+    - keep it accessible: real landmarks, focus states, light + dark themes
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ page.blurb | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+</head>
+<body class="site">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="{{ '/' | relative_url }}">collessay</a>
+    <p class="site-tagline">{{ site.tagline }}</p>
+  </header>
+
+  <div class="site-shell">
+
+    <nav class="site-nav" aria-label="Guides">
+      <p class="site-nav-title">Guides</p>
+      <ol class="site-nav-list">
+        {% for item in site.nav %}
+        <li class="site-nav-item{% if page.url == item.url %} is-current{% endif %}">
+          <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        </li>
+        {% endfor %}
+      </ol>
+    </nav>
+
+    <main class="site-main" id="main">
+      {% if page.title and page.url != "/" %}
+      <div class="page-head">
+        <h1 class="page-title">{{ page.title }}</h1>
+        {% if page.blurb %}<p class="page-blurb">{{ page.blurb }}</p>{% endif %}
+        {% if page.minutes %}<p class="page-meta">{{ page.minutes }} min read</p>{% endif %}
+      </div>
+      {% endif %}
+
+      <article class="prose">
+        {{ content }}
+      </article>
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>collessay — open, free, no logins, no upsells.
+       <a href="https://github.com/clwx-31/collessay">Source on GitHub</a>.</p>
+    <p class="site-footer-note">Guidance only. Nothing here is affiliated with any college,
+       the Common Application, or College Board.</p>
+  </footer>
+
+</body>
+</html>
