@@ -7,7 +7,7 @@
   --paper-note: #efe4c9;
   --ink: #182328;
   --ink-soft: #344248;
-  --graphite: #687175;
+  --graphite: #5f696d;
   --rule: #c9bdab;
   --rule-strong: #918475;
   --oxblood: #8b2f35;
@@ -1810,30 +1810,4 @@ button:focus-visible,
   .prose tr {
     break-inside: avoid;
   }
-}
-
-/* Example essays. Used on /examples/ and /examples/example-library/.
-   These blocks are full essay texts set inside explanatory prose — they need to
-   read as a distinct object on the page (a manuscript, a specimen), clearly
-   separated from the annotation that surrounds them. Placeholder treatment only;
-   this is one of the more interesting things on the site to design. */
-.essay {
-  margin: 1.75rem 0;
-  padding: 1.5rem 1.75rem;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: var(--accent-soft);
-  font-size: .96rem;
-  line-height: 1.7;
-}
-.essay > :first-child { margin-top: 0; }
-.essay > :last-child { margin-bottom: 0; }
-.essay p { margin: 0 0 1rem; }
-
-/* Print: the checklist is meant to be printed. Placeholder only — see AGENTS.md. */
-@media print {
-  .site-nav, .site-header, .site-footer, .skip-link { display: none; }
-  .site-shell { display: block; max-width: none; padding: 0; }
-  .prose { max-width: none; }
-  body.site { background: #fff; color: #000; font-size: 11pt; }
 }
